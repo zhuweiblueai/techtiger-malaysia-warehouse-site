@@ -1,0 +1,12 @@
+{
+  "name": "techtiger-malaysia-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TECHTIGER Malaysia overseas warehouse website",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
