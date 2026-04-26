@@ -1,0 +1,44 @@
+{
+  "_comment": "印尼入境海关申报表数据模板 - 请按实际信息填写",
+  "_updated": "",
+
+  "personal": {
+    "full_name": "",
+    "date_of_birth": "",
+    "gender": "",
+    "nationality": "",
+    "passport_number": "",
+    "passport_expiry": "",
+    "occupation": "",
+    "email": "",
+    "phone": ""
+  },
+
+  "travel": {
+    "flight_number": "",
+    "arrival_date": "",
+    "arrival_time": "",
+    "arrival_airport": "",
+    "visa_type": "",
+    "stay_duration_days": "",
+    "num_baggage": "",
+    "accommodation_name": "",
+    "accommodation_address": "",
+    "accommodation_city": ""
+  },
+
+  "customs_declaration": {
+    "carrying_cash_over_100m_idr": false,
+    "carrying_dutiable_goods": false,
+    "carrying_alcohol": false,
+    "alcohol_quantity_ml": 0,
+    "carrying_tobacco": false,
+    "tobacco_quantity_sticks": 0,
+    "carrying_electronics": false,
+    "electronics_description": "",
+    "carrying_prohibited_items": false,
+    "goods_description": ""
+  },
+
+  "family_members": []
+}
